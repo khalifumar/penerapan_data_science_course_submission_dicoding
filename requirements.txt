@@ -1,0 +1,18 @@
+pandas==2.0.3
+numpy==1.25.1
+matplotlib==3.7.2
+seaborn==0.12.2
+scipy==1.11.1
+scikit-learn==1.3.0
+joblib==1.3.2
+
+
+
+Ikuti PANDUAN_LOOKER.md, ringkasnya:
+
+Data source baru: unggah ulang data/employee_clean.csv yang baru, karena label kelompoknya berubah.
+Urutan benar tanpa awalan nomor: label sekarang sudah berurutan secara alfabet (00-01 th, Level 1, Skor 1 (Rendah), dan seterusnya). Urutan acak sebelumnya terjadi karena chart diurutkan berdasarkan metrik. Untuk kategori berurutan, atur Sort ke dimensinya sendiri, Ascending. Untuk kategori tanpa urutan, atur Sort ke Attrition Rate, Descending.
+Hapus filter Status Karyawan, dan ganti nama field mentah (gender, over_time, marital_status).
+Role Job: perbesar tinggi chart supaya sembilan label tampil.
+Tambahkan chart Keterlibatan Kerja, Kepuasan Kerja, dan Departemen, plus kotak teks keterangan KPI (1.058 dari 1.470 karyawan).
+Ambil screenshot baru, lalu ganti khalifumar_dicoding-dashboard.png. File yang ada sekarang masih screenshot versi lama.
